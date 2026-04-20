@@ -17,7 +17,12 @@ const nextConfig = {
                 protocol: 'https',
                 hostname: 'api.timecraftbd.com',
                 pathname: '/**',
-            }
+            },
+            {
+                protocol: 'https',
+                hostname: 'fashion-backend-mianz.onrender.com',
+                pathname: '/**',
+            },
         ]
     },
 };
